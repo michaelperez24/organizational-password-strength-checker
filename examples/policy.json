@@ -1,0 +1,23 @@
+{
+  "minimum_length": 14,
+  "maximum_length": 128,
+  "require_uppercase": true,
+  "require_lowercase": true,
+  "require_number": true,
+  "require_special": true,
+  "maximum_repeated_characters": 2,
+  "blocked_words": [
+    "password",
+    "welcome",
+    "letmein",
+    "admin",
+    "qwerty",
+    "changeme"
+  ],
+  "organization_words": [
+    "examplecorp",
+    "example",
+    "missionname"
+  ],
+  "minimum_entropy_bits": 60
+}
